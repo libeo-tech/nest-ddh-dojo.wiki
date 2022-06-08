@@ -1,6 +1,6 @@
 # Welcome to the Libeo backend tutorial!
 
-The goal of this tutorial is to provide a step by step introduction to the Libeo backend architecture. You can find more information about it [on the DDH Notion page](https://www.notion.so/libeo/Domain-Driven-Hexagonal-3aa51d26db7a443f93e7d988cdf3b696).
+The goal of this tutorial is to provide a step by step introduction to the Libeo backend architecture. You can find more information about it [on the DDH Notion page](https://www.notion.so/libeo/Domain-Driven-Hexagonal-3aa51d26db7a443f93e7d988cdf3b696). During step 3 to 6, you will write a pull request for a new feature.
 
 While following this tutorial, do not hesitate to provide [feedback](https://www.notion.so/libeo/Feedback-sur-le-tutoriel-backend-631fa91362d346e99ca6157fee97f68c) so that we may improve our onboarding for all the new Libeons.
 
